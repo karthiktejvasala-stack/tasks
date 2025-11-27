@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+face_recognition
+dlib
+opencv-python
+numpy
+dlib
+face_recognition_models
+#uvicorn main:app --host 0.0.0.0 --port 8000
+#curl -X POST -F "image1=@/path/to/image1.jpg" -F "image2=@/path/to/image2.jpg" http://localhost:8000/verify
